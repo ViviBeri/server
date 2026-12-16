@@ -50,3 +50,7 @@ For local development you provide the system dependencies yourself — **Python 
 ---
 
 [![A project from the Open Home Foundation](https://www.openhomefoundation.org/badges/ohf-project.png)](https://www.openhomefoundation.org/)
+
+## Daily repository maintenance
+
+<!-- DAILY_MAINTENANCE_TIMESTAMP -->2026-12-16 09:14:29 IST<!-- /DAILY_MAINTENANCE_TIMESTAMP -->
